@@ -1,5 +1,7 @@
 <?php
 class Notifications extends Controller {
+    private $notificationModel;
+
     public function __construct() {
         $this->requireLogin();
         $this->notificationModel = $this->model('Notification');

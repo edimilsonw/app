@@ -1,5 +1,9 @@
 <?php
 class Transactions extends Controller {
+    private $transactionModel;
+    private $categoryModel;
+    private $userModel;
+
     public function __construct() {
         $this->requireLogin();
         $this->transactionModel = $this->model('Transaction');

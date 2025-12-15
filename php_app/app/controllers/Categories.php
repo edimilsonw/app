@@ -1,5 +1,8 @@
 <?php
 class Categories extends Controller {
+    private $categoryModel;
+    private $userModel;
+
     public function __construct() {
         $this->requireLogin();
         $this->categoryModel = $this->model('Category');

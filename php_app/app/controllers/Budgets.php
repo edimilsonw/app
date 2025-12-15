@@ -1,5 +1,10 @@
 <?php
 class Budgets extends Controller {
+    private $budgetModel;
+    private $categoryModel;
+    private $transactionModel;
+    private $userModel;
+
     public function __construct() {
         $this->requireLogin();
         $this->budgetModel = $this->model('Budget');

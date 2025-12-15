@@ -1,5 +1,8 @@
 <?php
 class Reports extends Controller {
+    private $transactionModel;
+    private $userModel;
+
     public function __construct() {
         $this->requireLogin();
         $this->transactionModel = $this->model('Transaction');

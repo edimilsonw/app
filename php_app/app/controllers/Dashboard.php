@@ -1,5 +1,9 @@
 <?php
 class Dashboard extends Controller {
+    private $transactionModel;
+    private $userModel;
+    private $notificationModel;
+
     public function __construct() {
         $this->requireLogin();
         $this->transactionModel = $this->model('Transaction');
