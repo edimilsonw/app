@@ -1,0 +1,40 @@
+/* Budgets */
+.budget-list {
+    margin-top: 20px;
+}
+.budget-item {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: var(--radius);
+    margin-bottom: 15px;
+}
+.budget-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+.progress-bar-bg {
+    background: #e0e0e0;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+.progress-bar {
+    height: 100%;
+    transition: width 0.3s;
+}
+.progress-bar.success { background: var(--success); }
+.progress-bar.danger { background: var(--danger); }
+
+.budget-form .input-group {
+    display: flex;
+    gap: 5px;
+}
+.budget-form input {
+    flex: 1;
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}

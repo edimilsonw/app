@@ -1,0 +1,21 @@
+<?php require_once '../app/views/layouts/header.php'; ?>
+<div class="card auth-card">
+    <h2>Entrar</h2>
+    <form action="<?php echo BASE_URL; ?>/users/login" method="post">
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" name="email" class="form-control <?php echo (!empty($data['email_err'])) ? 'is-invalid' : ''; ?>" value="<?php echo $data['email']; ?>">
+            <span class="invalid-feedback"><?php echo $data['email_err']; ?></span>
+        </div>
+        <div class="form-group">
+            <label>Senha</label>
+            <input type="password" name="password" class="form-control <?php echo (!empty($data['password_err'])) ? 'is-invalid' : ''; ?>" value="<?php echo $data['password']; ?>">
+            <span class="invalid-feedback"><?php echo $data['password_err']; ?></span>
+        </div>
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </div>
+        <p class="text-center"><a href="<?php echo BASE_URL; ?>/users/register">Não tem conta? Registre-se</a></p>
+    </form>
+</div>
+<?php require_once '../app/views/layouts/footer.php'; ?>
